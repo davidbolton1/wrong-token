@@ -1,0 +1,14 @@
+{
+  "name": "missing-audience-javascript",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@hapi/jwt": "3.2.5",
+    "aws-jwt-verify": "5.2.1",
+    "express-jwt": "8.5.1",
+    "fast-jwt": "6.3.8",
+    "jose": "6.3.1",
+    "jsonwebtoken": "9.0.3",
+    "passport-jwt": "4.0.1"
+  }
+}
